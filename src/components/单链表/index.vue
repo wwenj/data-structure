@@ -79,13 +79,13 @@ export default {
           return -1
         }
       }
-      // 寻找目标节点item的上一个节点，未找到返回-1
+      // 寻找目标节点item的上一个节点，未找到返回null
       function findPrev (item) {
         let currNode = this._head
         while (currNode.next !== null && currNode.next.element !== item) {
           currNode = currNode.next
         }
-        if (currNode.next !== item) {
+        if (currNode.next !== null) {
           return currNode
         } else {
           return null
